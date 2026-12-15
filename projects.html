@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Startup Success Prediction System | Priyansh Kochar</title>
+  <meta name="description" content="Technical documentation, model performance dashboard, Google Colab workflow, conclusions, and project files for the Startup Success Prediction System by Priyansh Kochar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%237D8063'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='15' font-weight='700'%3EPK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Deep Charcoal Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">PK</span>
+        <span>Priyansh Kochar</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        data-nav-toggle
+      >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-menu" id="primary-nav" data-nav-menu>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="certificates.html">Certificates</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link is-active" href="projects.html" aria-current="page">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Title Header -->
+    <div class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Projects</span>
+          <span aria-hidden="true">/</span>
+          <span>Startup Success Prediction</span>
+        </div>
+        <p class="section-eyebrow">Machine Learning Classification Project</p>
+        <h1 class="page-title">STARTUP SUCCESS PREDICTION SYSTEM</h1>
+      </div>
+    </div>
+
+    <!-- Section A: Project Overview -->
+    <section class="section section--ivory" id="overview" aria-labelledby="overview-heading">
+      <div class="container overview-grid">
+        <!-- Left: Editorial Data & ML Visual Banner -->
+        <div class="project-banner-card">
+          <svg
+            class="project-banner-svg"
+            viewBox="0 0 540 410"
+            role="img"
+            aria-label="Startup Analytics and Machine Learning classification visual summary showing model ROC-AUC, feature signals, and dataset pipeline"
+          >
+            <rect width="540" height="410" rx="12" fill="#F5F0E8" />
+            <rect x="18" y="18" width="504" height="374" rx="10" fill="#FFFEFA" stroke="#DDD4C7" stroke-width="1.2" />
+
+            <!-- Top Header Bar -->
+            <rect x="18" y="18" width="504" height="46" rx="10" fill="#343A32" />
+            <rect x="18" y="54" width="504" height="10" fill="#343A32" />
+            <circle cx="42" cy="41" r="5" fill="#B98263" />
+            <circle cx="60" cy="41" r="5" fill="#A3A77D" />
+            <circle cx="78" cy="41" r="5" fill="#7D8063" />
+            <text x="102" y="45" fill="#F5F0E8" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">
+              VENTURE OUTCOME ANALYTICS &middot; CLASSIFICATION PIPELINE
+            </text>
+
+            <!-- Left Mini Panel: Pipeline Flow -->
+            <rect x="36" y="84" width="218" height="148" rx="8" fill="#F5F0E8" stroke="#DDD4C7" />
+            <text x="52" y="108" fill="#7D8063" font-family="Inter, sans-serif" font-size="10" font-weight="700" letter-spacing="1">
+              OUTCOME FILTERING
+            </text>
+            <text x="52" y="138" fill="#343A32" font-family="DM Sans, sans-serif" font-size="24" font-weight="700">
+              66,368
+            </text>
+            <text x="142" y="138" fill="#77766F" font-family="Inter, sans-serif" font-size="11">
+              total rows
+            </text>
+            <line x1="52" y1="154" x2="238" y2="154" stroke="#DDD4C7" />
+            <text x="52" y="182" fill="#343A32" font-family="DM Sans, sans-serif" font-size="24" font-weight="700">
+              13,334
+            </text>
+            <text x="142" y="182" fill="#77766F" font-family="Inter, sans-serif" font-size="11">
+              known outcomes
+            </text>
+            <rect x="52" y="196" width="84" height="22" rx="11" fill="#7D8063" />
+            <text x="94" y="211" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="10" font-weight="600">
+              53.2% Success
+            </text>
+            <rect x="144" y="196" width="84" height="22" rx="11" fill="#E5D8C5" />
+            <text x="186" y="211" text-anchor="middle" fill="#343A32" font-family="Inter, sans-serif" font-size="10" font-weight="600">
+              46.8% Closed
+            </text>
+
+            <!-- Right Mini Panel: ROC Curve Illustration -->
+            <rect x="270" y="84" width="234" height="148" rx="8" fill="#F5F0E8" stroke="#DDD4C7" />
+            <text x="286" y="108" fill="#7D8063" font-family="Inter, sans-serif" font-size="10" font-weight="700" letter-spacing="1">
+              ROC-AUC DISCRIMINATION
+            </text>
+            <!-- Grid lines -->
+            <line x1="292" y1="210" x2="486" y2="210" stroke="#DDD4C7" stroke-width="1.2" />
+            <line x1="292" y1="124" x2="292" y2="210" stroke="#DDD4C7" stroke-width="1.2" />
+            <line x1="292" y1="210" x2="486" y2="124" stroke="#B98263" stroke-width="1.4" stroke-dasharray="4 4" />
+            <!-- Smooth ROC Curve -->
+            <path d="M 292 210 C 312 152, 355 128, 486 124" fill="none" stroke="#7D8063" stroke-width="3" stroke-linecap="round" />
+            <path d="M 292 210 C 325 164, 372 138, 486 124" fill="none" stroke="#343A32" stroke-width="1.5" stroke-opacity="0.45" />
+            <rect x="382" y="180" width="98" height="24" rx="6" fill="#FFFEFA" stroke="#DDD4C7" />
+            <text x="431" y="196" text-anchor="middle" fill="#343A32" font-family="Inter, sans-serif" font-size="11" font-weight="700">
+              AUC 0.8319
+            </text>
+
+            <!-- Bottom Panel: Model Benchmark Bars -->
+            <rect x="36" y="248" width="468" height="126" rx="8" fill="#F5F0E8" stroke="#DDD4C7" />
+            <text x="52" y="272" fill="#7D8063" font-family="Inter, sans-serif" font-size="10" font-weight="700" letter-spacing="1">
+              CLASSIFICATION ACCURACY BENCHMARK
+            </text>
+
+            <!-- Bar 1: Random Forest -->
+            <text x="52" y="299" fill="#343A32" font-family="Inter, sans-serif" font-size="12" font-weight="600">Random Forest</text>
+            <rect x="184" y="287" width="246" height="14" rx="7" fill="#E5D8C5" />
+            <rect x="184" y="287" width="186" height="14" rx="7" fill="#7D8063" />
+            <text x="442" y="299" fill="#343A32" font-family="Inter, sans-serif" font-size="12" font-weight="700">75.40%</text>
+
+            <!-- Bar 2: Logistic Regression -->
+            <text x="52" y="326" fill="#4B4C45" font-family="Inter, sans-serif" font-size="12" font-weight="500">Logistic Regression</text>
+            <rect x="184" y="314" width="246" height="14" rx="7" fill="#E5D8C5" />
+            <rect x="184" y="314" width="180" height="14" rx="7" fill="#A3A77D" />
+            <text x="442" y="326" fill="#4B4C45" font-family="Inter, sans-serif" font-size="12" font-weight="600">73.27%</text>
+
+            <!-- Bar 3: Decision Tree -->
+            <text x="52" y="353" fill="#4B4C45" font-family="Inter, sans-serif" font-size="12" font-weight="500">Decision Tree</text>
+            <rect x="184" y="341" width="246" height="14" rx="7" fill="#E5D8C5" />
+            <rect x="184" y="341" width="176" height="14" rx="7" fill="#B98263" fill-opacity="0.72" />
+            <text x="442" y="353" fill="#4B4C45" font-family="Inter, sans-serif" font-size="12" font-weight="600">72.37%</text>
+          </svg>
+        </div>
+
+        <!-- Right: Project Overview Content -->
+        <div class="overview-content">
+          <div>
+            <p class="section-eyebrow">Project Overview</p>
+            <h2 class="section-title" id="overview-heading">Predicting Venture Outcomes from Historical Data</h2>
+            <p class="overview-summary">
+              Developed a Machine Learning classification project that predicts whether a startup succeeds (acquired or IPO) or fails (closed) using historical Crunchbase startup records.
+            </p>
+          </div>
+
+          <div class="dataset-stats-row">
+            <div class="stat-mini-card">
+              <div class="stat-mini-label">Total Records</div>
+              <div class="stat-mini-value">66,368</div>
+            </div>
+            <div class="stat-mini-card">
+              <div class="stat-mini-label">Known-Outcome Records</div>
+              <div class="stat-mini-value">13,334</div>
+            </div>
+          </div>
+
+          <div class="overview-lists">
+            <div class="info-panel">
+              <h3 class="info-panel-title">Algorithms Compared</h3>
+              <ol class="algo-list">
+                <li><span class="algo-num">1</span> Random Forest</li>
+                <li><span class="algo-num">2</span> Logistic Regression</li>
+                <li><span class="algo-num">3</span> Decision Tree</li>
+              </ol>
+            </div>
+
+            <div class="info-panel">
+              <h3 class="info-panel-title">Five Core Features</h3>
+              <div class="feature-chips">
+                <code class="code-chip">funding_total_usd</code>
+                <code class="code-chip">funding_rounds</code>
+                <code class="code-chip">founded_year</code>
+                <code class="code-chip">main_category</code>
+                <code class="code-chip">country_code</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prominent Section: Model Performance Dashboard -->
+    <section class="section section--alt" id="performance-dashboard" aria-labelledby="dashboard-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Evaluation Benchmark</p>
+          <h2 class="section-title" id="dashboard-heading">Model Performance Dashboard</h2>
+          <p class="section-subtitle">
+            Test-set evaluation across three supervised classification algorithms on known-outcome startup records.
+          </p>
+        </header>
+
+        <!-- Three Large KPI Metric Cards -->
+        <div class="dashboard-metrics-grid">
+          <article class="card card--interactive kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">Accuracy</span>
+              <span class="kpi-badge">Top Model</span>
+            </div>
+            <div class="kpi-value">75.40%</div>
+            <div class="kpi-footer">
+              <strong>Random Forest</strong> &middot; Best overall classification accuracy
+            </div>
+          </article>
+
+          <article class="card card--interactive kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">ROC-AUC</span>
+              <span class="kpi-badge">Top Model</span>
+            </div>
+            <div class="kpi-value">0.8319</div>
+            <div class="kpi-footer">
+              <strong>Random Forest</strong> &middot; Strongest class separation
+            </div>
+          </article>
+
+          <article class="card card--interactive kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">F1-Score</span>
+              <span class="kpi-badge">Top Model</span>
+            </div>
+            <div class="kpi-value">0.7701</div>
+            <div class="kpi-footer">
+              <strong>Random Forest</strong> &middot; Precision 76.59% · Recall 77.45%
+            </div>
+          </article>
+        </div>
+
+        <!-- Compact Model Comparison Table -->
+        <div class="card table-card">
+          <div class="table-card-header">
+            <h3 class="table-card-title">Model Comparison Summary</h3>
+            <span style="font-size: 0.84rem; color: var(--text-secondary);">Best performing algorithm highlighted</span>
+          </div>
+          <div class="table-responsive">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th scope="col">Algorithm</th>
+                  <th scope="col">Accuracy</th>
+                  <th scope="col">ROC-AUC</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="is-best">
+                  <td>
+                    Random Forest
+                    <span class="best-tag">Best</span>
+                  </td>
+                  <td>75.40%</td>
+                  <td>0.8319</td>
+                </tr>
+                <tr>
+                  <td>Logistic Regression</td>
+                  <td>73.27%</td>
+                  <td>0.8089</td>
+                </tr>
+                <tr>
+                  <td>Decision Tree</td>
+                  <td>72.37%</td>
+                  <td>0.7996</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section B: My Contribution — Google Colab Sections 1 to 4 -->
+    <section class="section section--ivory" id="colab-contribution" aria-labelledby="colab-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Technical Documentation</p>
+          <h2 class="section-title" id="colab-heading">My Contribution – Google Colab Sections 1 to 4</h2>
+          <p class="section-subtitle">
+            Notebook setup, dataset ingestion, structural inspection, and exploratory status distribution analysis.
+          </p>
+        </header>
+
+        <div class="colab-timeline">
+          <!-- Section 1 -->
+          <article class="card colab-step">
+            <div class="colab-step-num" aria-hidden="true">01</div>
+            <div class="colab-step-body">
+              <div class="colab-step-header">
+                <h3>Section 1: Install &amp; Import Libraries</h3>
+                <p>
+                  Configured the Google Colab environment and imported numerical, tabular, visualization, model serialization, and Scikit-learn classification modules.
+                </p>
+              </div>
+
+              <div class="tech-tags" aria-label="Imported libraries">
+                <span class="tech-tag">numpy</span>
+                <span class="tech-tag">pandas</span>
+                <span class="tech-tag">matplotlib</span>
+                <span class="tech-tag">seaborn</span>
+                <span class="tech-tag">joblib</span>
+                <span class="tech-tag">scikit-learn</span>
+              </div>
+
+              <pre class="code-block"><code><span class="code-comment"># Install required ML &amp; visualization packages in Colab</span>
+!pip -q install scikit-learn seaborn joblib
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+import joblib
+
+from sklearn.model_selection import train_test_split
+from sklearn.compose import ColumnTransformer
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LogisticRegression
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.ensemble import RandomForestClassifier</code></pre>
+            </div>
+          </article>
+
+          <!-- Section 2 -->
+          <article class="card colab-step">
+            <div class="colab-step-num" aria-hidden="true">02</div>
+            <div class="colab-step-body">
+              <div class="colab-step-header">
+                <h3>Section 2: Upload &amp; Read Dataset</h3>
+                <p>
+                  Uploaded and parsed <code class="code-chip">big_startup_secsees_dataset.csv</code> into a Pandas DataFrame and verified the initial row and column dimensions.
+                </p>
+              </div>
+
+              <pre class="code-block"><code>uploaded = files.upload()
+csv_name = next((name for name in uploaded if name.lower().endswith(".csv")), None)
+df = pd.read_csv(io.BytesIO(uploaded[csv_name]))
+
+print("Loaded file:", csv_name)
+print("Dataset shape:", df.shape)</code></pre>
+
+              <div class="terminal-output" aria-label="Section 2 execution output">
+                <div class="terminal-bar">
+                  <span>Colab Output</span>
+                  <span>stdout</span>
+                </div>
+                <div class="terminal-body">Loaded file: big_startup_secsees_dataset.csv
+Dataset shape: (66368, 14)</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 3 -->
+          <article class="card colab-step">
+            <div class="colab-step-num" aria-hidden="true">03</div>
+            <div class="colab-step-body">
+              <div class="colab-step-header">
+                <h3>Section 3: Inspect the Dataset</h3>
+                <p>
+                  Performed column name inspection, data type inspection, missing value inspection, duplicate row inspection, and target status count inspection across all 66,368 rows.
+                </p>
+              </div>
+
+              <pre class="code-block"><code>print("Column names:", df.columns.tolist())
+display(df.dtypes.to_frame("Data type"))
+display(df.isna().sum().sort_values(ascending=False).to_frame("Missing values"))
+print("Duplicate rows:", df.duplicated().sum())
+display(df["status"].astype(str).str.lower().value_counts(dropna=False).to_frame("Records"))</code></pre>
+
+              <div>
+                <p style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--olive); margin-bottom: 10px;">
+                  Dataset Columns (14)
+                </p>
+                <div class="columns-grid">
+                  <div class="col-cell"><span class="col-idx">1</span><span class="col-name">permalink</span></div>
+                  <div class="col-cell"><span class="col-idx">2</span><span class="col-name">name</span></div>
+                  <div class="col-cell"><span class="col-idx">3</span><span class="col-name">homepage_url</span></div>
+                  <div class="col-cell"><span class="col-idx">4</span><span class="col-name">category_list</span></div>
+                  <div class="col-cell"><span class="col-idx">5</span><span class="col-name">funding_total_usd</span></div>
+                  <div class="col-cell"><span class="col-idx">6</span><span class="col-name">status</span></div>
+                  <div class="col-cell"><span class="col-idx">7</span><span class="col-name">country_code</span></div>
+                  <div class="col-cell"><span class="col-idx">8</span><span class="col-name">state_code</span></div>
+                  <div class="col-cell"><span class="col-idx">9</span><span class="col-name">region</span></div>
+                  <div class="col-cell"><span class="col-idx">10</span><span class="col-name">city</span></div>
+                  <div class="col-cell"><span class="col-idx">11</span><span class="col-name">funding_rounds</span></div>
+                  <div class="col-cell"><span class="col-idx">12</span><span class="col-name">founded_at</span></div>
+                  <div class="col-cell"><span class="col-idx">13</span><span class="col-name">first_funding_at</span></div>
+                  <div class="col-cell"><span class="col-idx">14</span><span class="col-name">last_funding_at</span></div>
+                </div>
+              </div>
+
+              <div class="inspect-split">
+                <div class="terminal-output" aria-label="Duplicate inspection output">
+                  <div class="terminal-bar">
+                    <span>Integrity Check</span>
+                    <span>stdout</span>
+                  </div>
+                  <div class="terminal-body">Duplicate rows: 0</div>
+                </div>
+
+                <table class="status-data-table" aria-label="Startup status counts">
+                  <thead>
+                    <tr>
+                      <th scope="col">Status</th>
+                      <th scope="col">Records</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>operating</td>
+                      <td>53,034</td>
+                    </tr>
+                    <tr>
+                      <td>closed</td>
+                      <td>6,238</td>
+                    </tr>
+                    <tr>
+                      <td>acquired</td>
+                      <td>5,549</td>
+                    </tr>
+                    <tr>
+                      <td>ipo</td>
+                      <td>1,547</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 4 -->
+          <article class="card colab-step">
+            <div class="colab-step-num" aria-hidden="true">04</div>
+            <div class="colab-step-body">
+              <div class="colab-step-header">
+                <h3>Section 4: Explore Startup Status</h3>
+                <p>
+                  Created a Seaborn bar chart showing the distribution of startup statuses across all 66,368 records before isolating known outcomes.
+                </p>
+              </div>
+
+              <pre class="code-block"><code>status_counts = df["status"].astype(str).str.strip().str.lower().value_counts()
+
+plt.figure(figsize=(8, 5))
+sns.barplot(x=status_counts.index, y=status_counts.values)
+plt.title("Distribution of Startup Status")
+plt.xlabel("Startup status")
+plt.ylabel("Number of startups")
+plt.xticks(rotation=25)
+plt.tight_layout()
+plt.show()</code></pre>
+
+              <div class="chart-preview-card">
+                <button
+                  type="button"
+                  class="poster-trigger"
+                  data-lightbox-src="assets/images/startup-status-chart.png"
+                  data-lightbox-title="Distribution of Startup Status"
+                  data-lightbox-subtitle="Seaborn bar chart across all 66,368 Crunchbase startup records"
+                  data-lightbox-alt="Seaborn bar chart titled Distribution of Startup Status showing operating 53,034, closed 6,238, acquired 5,549, and ipo 1,547"
+                >
+                  <img
+                    src="assets/images/startup-status-chart.png"
+                    alt="Seaborn bar chart: Distribution of Startup Status (operating: 53,034; closed: 6,238; acquired: 5,549; ipo: 1,547)"
+                    width="790"
+                    height="490"
+                    loading="lazy"
+                  >
+                </button>
+                <div class="chart-caption">
+                  <span><strong>Chart Title:</strong> Distribution of Startup Status</span>
+                  <span>Click chart to enlarge</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section C: Project Conclusions -->
+    <section class="section section--alt" id="conclusions" aria-labelledby="conclusions-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Results &amp; Synthesis</p>
+          <h2 class="section-title" id="conclusions-heading">Project Conclusions</h2>
+          <p class="section-subtitle">
+            Academic poster presentation alongside comparative findings, preprocessing impact, and future research directions.
+          </p>
+        </header>
+
+        <div class="conclusions-grid">
+          <!-- Left: Project Poster (Enlargeable Lightbox) -->
+          <div class="card poster-card">
+            <button
+              type="button"
+              class="poster-trigger"
+              data-lightbox-src="assets/images/Startup_Success_Prediction_Poster.png"
+              data-lightbox-title="Startup_Success_Prediction_Poster"
+              data-lightbox-subtitle="Startup Success Prediction Using Machine Learning · Full Academic Poster"
+              data-lightbox-alt="Full academic project poster for Startup Success Prediction Using Machine Learning"
+            >
+              <div class="poster-frame">
+                <img
+                  src="assets/images/Startup_Success_Prediction_Poster.png"
+                  alt="Startup_Success_Prediction_Poster: Comparative study of Random Forest, Logistic Regression, and Decision Tree"
+                  width="1448"
+                  height="2048"
+                  loading="lazy"
+                >
+              </div>
+              <div class="poster-meta">
+                <div>
+                  <div class="poster-meta-title">Startup_Success_Prediction_Poster</div>
+                  <div class="poster-meta-sub">Click poster to view full resolution</div>
+                </div>
+                <span class="edu-badge edu-badge--current">Enlarge</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Right: Structured Conclusion Cards -->
+          <div class="conclusion-cards-stack">
+            <div class="conclusion-metrics-row">
+              <!-- Best Accuracy -->
+              <article class="card conclusion-card conclusion-card--accent">
+                <h3 class="conclusion-card-title">Best Accuracy</h3>
+                <div class="bar-list">
+                  <div>
+                    <div class="bar-item-head is-winner">
+                      <span>Random Forest</span>
+                      <span>75.40%</span>
+                    </div>
+                    <div class="bar-track">
+                      <div class="bar-fill bar-fill--winner" style="width: 75.40%;"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="bar-item-head">
+                      <span>Logistic Regression</span>
+                      <span>73.27%</span>
+                    </div>
+                    <div class="bar-track">
+                      <div class="bar-fill" style="width: 73.27%;"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="bar-item-head">
+                      <span>Decision Tree</span>
+                      <span>72.37%</span>
+                    </div>
+                    <div class="bar-track">
+                      <div class="bar-fill" style="width: 72.37%;"></div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Best ROC-AUC -->
+              <article class="card conclusion-card conclusion-card--accent">
+                <h3 class="conclusion-card-title">Best ROC-AUC</h3>
+                <div class="bar-list">
+                  <div>
+                    <div class="bar-item-head is-winner">
+                      <span>Random Forest</span>
+                      <span>0.8319</span>
+                    </div>
+                    <div class="bar-track">
+                      <div class="bar-fill bar-fill--winner" style="width: 83.19%;"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="bar-item-head">
+                      <span>Logistic Regression</span>
+                      <span>0.8089</span>
+                    </div>
+                    <div class="bar-track">
+                      <div class="bar-fill" style="width: 80.89%;"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="bar-item-head">
+                      <span>Decision Tree</span>
+                      <span>0.7996</span>
+                    </div>
+                    <div class="bar-track">
+                      <div class="bar-fill" style="width: 79.96%;"></div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Best F1-Score -->
+            <article class="card conclusion-card">
+              <h3 class="conclusion-card-title">Best F1-Score — Random Forest</h3>
+              <div class="f1-grid">
+                <div class="f1-stat">
+                  <div class="f1-stat-label">F1-Score</div>
+                  <div class="f1-stat-val">0.7701</div>
+                </div>
+                <div class="f1-stat">
+                  <div class="f1-stat-label">Precision</div>
+                  <div class="f1-stat-val">76.59%</div>
+                </div>
+                <div class="f1-stat">
+                  <div class="f1-stat-label">Recall</div>
+                  <div class="f1-stat-val">77.45%</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Key Finding -->
+            <article class="card conclusion-card conclusion-card--terracotta">
+              <h3 class="conclusion-card-title">Key Finding</h3>
+              <p style="font-size: 0.98rem; color: var(--text-heading); font-weight: 500;">
+                <code class="code-chip">funding_total_usd</code> and <code class="code-chip">funding_rounds</code> were the strongest predictors of startup success across models.
+              </p>
+            </article>
+
+            <!-- Preprocessing Impact -->
+            <article class="card conclusion-card">
+              <h3 class="conclusion-card-title">Preprocessing Impact</h3>
+              <ul class="conclusion-list">
+                <li>Filtered the dataset to known outcomes: <strong>13,334 rows</strong>.</li>
+                <li>Class balance — Success: <strong>53.2%</strong> | Failure: <strong>46.8%</strong>.</li>
+                <li>Applied median/mode imputation.</li>
+                <li>Used balanced class weights through <code class="code-chip">class_weight="balanced"</code> and <code class="code-chip">"balanced_subsample"</code>.</li>
+              </ul>
+              <p style="margin-top: 12px; font-size: 0.92rem; color: var(--text-secondary);">
+                These preprocessing steps improved model generalization.
+              </p>
+            </article>
+
+            <!-- Future Work -->
+            <article class="card conclusion-card">
+              <h3 class="conclusion-card-title">Future Work</h3>
+              <ul class="conclusion-list">
+                <li>Evaluate gradient boosting models such as XGBoost and LightGBM.</li>
+                <li>Tune hyperparameters using cross-validation.</li>
+                <li>Test temporal train-test splits.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section D: Project Documents (Google Drive-inspired list) -->
+    <section class="section section--ivory" id="documents" aria-labelledby="documents-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Attached Repository</p>
+          <h2 class="section-title" id="documents-heading">Project Documents</h2>
+        </header>
+
+        <div class="card drive-list-card">
+          <div class="drive-list-head" aria-hidden="true">
+            <span>Name</span>
+            <span>Format</span>
+            <span style="text-align: right;">Action</span>
+          </div>
+
+          <a class="drive-row" href="assets/docs/Copy_of_Startup_Success_Prediction.ipynb" download="Copy_of_Startup_Success_Prediction.ipynb">
+            <div class="drive-file-main">
+              <span class="file-icon file-icon--ipynb" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="drive-filename">Copy_of_Startup_Success_Prediction.ipynb</span>
+            </div>
+            <span class="drive-filetype">Colab Notebook</span>
+            <span class="drive-action">
+              <span>Download</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </span>
+          </a>
+
+          <a class="drive-row" href="assets/docs/Startup_Success_Prediction_Poster.pptx" download="Startup_Success_Prediction_Poster.pptx">
+            <div class="drive-file-main">
+              <span class="file-icon file-icon--pptx" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <span class="drive-filename">Startup_Success_Prediction_Poster.pptx</span>
+            </div>
+            <span class="drive-filetype">PowerPoint Poster</span>
+            <span class="drive-action">
+              <span>Download</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </span>
+          </a>
+
+          <a class="drive-row" href="assets/docs/Startup_Success_Prediction_Project_Report.docx" download="Startup_Success_Prediction_Project_Report.docx">
+            <div class="drive-file-main">
+              <span class="file-icon file-icon--docx" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </span>
+              <span class="drive-filename">Startup_Success_Prediction_Project_Report.docx</span>
+            </div>
+            <span class="drive-filetype">Word Report</span>
+            <span class="drive-action">
+              <span>Download</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </span>
+          </a>
+
+          <a class="drive-row" href="assets/docs/Startup_Success_Prediction_Analysis.xlsx" download="Startup_Success_Prediction_Analysis.xlsx">
+            <div class="drive-file-main">
+              <span class="file-icon file-icon--xlsx" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="3" y1="15" x2="21" y2="15"></line>
+                  <line x1="9" y1="3" x2="9" y2="21"></line>
+                </svg>
+              </span>
+              <span class="drive-filename">Startup_Success_Prediction_Analysis.xlsx</span>
+            </div>
+            <span class="drive-filetype">Excel Workbook</span>
+            <span class="drive-action">
+              <span>Download</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <p class="drive-caption">All the project files are attached above for reference.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Lightbox Modal -->
+  <div
+    class="lightbox"
+    id="media-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="lightbox-heading"
+  >
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div>
+          <h3 class="lightbox-title" id="lightbox-heading" data-lightbox-title>Preview</h3>
+          <p class="lightbox-subtitle" data-lightbox-subtitle></p>
+        </div>
+        <div class="lightbox-actions">
+          <a
+            class="btn btn--secondary"
+            data-lightbox-pdf
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+            style="padding: 8px 14px; font-size: 0.85rem;"
+          >
+            Original PDF
+          </a>
+          <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span>Close</span>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox-media-wrap">
+        <img class="lightbox-img" alt="" data-lightbox-img hidden>
+      </div>
+    </div>
+  </div>
+
+  <!-- Consistent Deep Charcoal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-name">Priyansh Kochar</span>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <a class="footer-link" href="mailto:pkochar2007@gmail.com">pkochar2007@gmail.com</a>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <a
+        class="footer-link"
+        href="https://www.linkedin.com/in/priyansh-kochar-0249a03a7?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
